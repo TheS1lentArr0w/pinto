@@ -1,0 +1,13 @@
+{
+  "addons": {
+    "your-extension-id@example.com": {
+      "updates": [
+        {
+          "version": "1.0.0",
+          "update_link": "https://updates.yourdomain.com/extension-1.0.0.xpi",
+          "update_hash": "sha256:PUT_THE_SHA256_HASH_OF_THE_XPI_HERE"
+        }
+      ]
+    }
+  }
+}
